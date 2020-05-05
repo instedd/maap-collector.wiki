@@ -3,6 +3,10 @@
 Releases of new versions of Maap Collector are published according to lifecycles of projects (https://github.com/instedd/maap-collector/projects), usually grouping a couple of features and bug fixes on each iteration. Each release comprises the publication of a group of files required for the installation
 of Maap Collector in both Windows and MacOs environments, that are generated on each successful build.
 
+## Drafts
+
+Commits pushed into `master` branch trigger a build and the resulting files are pushed into the most recent Draft pointed out by     
+
 ## Files
 
 Currently, the following files are being generated during each build:
