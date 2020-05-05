@@ -11,7 +11,7 @@ Commits pushed into `master` branch trigger a build and resulting files are push
 
 A release of a particular version is published after being tested, once the objectives for the current iteration are accomplished. From that moment on, the release is frozen. New commits into `master` branch won't affect the contents of the release, even if the name of the release matches the current version (pointed out by `package.json`). 
 
-## Files
+## Included Files
 
 Currently, the following files are being generated during each build:
 * latest-mac.yml
