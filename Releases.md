@@ -3,7 +3,7 @@
 Releases of new versions of Maap Collector are published according to lifecycles of projects (https://github.com/instedd/maap-collector/projects), usually grouping a couple of features and bug fixes on each iteration. Each release comprises a group of files required for the installation
 of Maap Collector in both Windows and MacOs environments, which are generated on each Travis build.
 
-Each release is named following Semantic Versioning technique (<Major.Minor.Patch> format).
+Each release is named following `Semantic Versioning technique` (`<Major.Minor.Patch>` format).
 
 ## Drafts
 
