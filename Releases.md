@@ -3,6 +3,8 @@
 Releases of new versions of Maap Collector are published according to lifecycles of projects (https://github.com/instedd/maap-collector/projects), usually grouping a couple of features and bug fixes on each iteration. Each release comprises a group of files required for the installation
 of Maap Collector in both Windows and MacOs environments, which are generated on each Travis build.
 
+Each release is named following Semantic Versioning technique (<Major.Minor.Patch> format).
+
 ## Drafts
 
 Commits pushed into `master` branch trigger a build and resulting files are pushed into the most recent Draft, which is named after `package.json` `version` number. This process will repeat indefinitely until either the Draft is published (released) or the `version` field is updated. In the latter case, a new Draft for that now most recent version is created, and following commits in master will start updating the content of the new Draft.  
