@@ -14,7 +14,7 @@ Currently, the following files are being generated during each build:
 * maap-collector-[instance]-setup-[release-version]-[instance].exe
 * maap-collector-[instance]-setup-[release-version]-[instance].exe.blockmap
 
-At this moment, macOS files are being used only for testing purposes, whereas Windows files are being used
+At this moment, MacOS files are being used for testing purposes only, whereas Windows files are being used
 in productive instances. Actual application installers are in `.dmg`, `.msi` and `.exe` files.
 
 # Creating
