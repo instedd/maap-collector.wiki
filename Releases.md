@@ -7,6 +7,10 @@ of Maap Collector in both Windows and MacOs environments, that are generated on 
 
 Commits pushed into `master` branch trigger a build and resulting files are pushed into the most recent Draft, which is named after `package.json` `version`. This process will repeat indefinitely until either the Draft is published (released) or the `version` field is updated. In the latter case, a new Draft for that now most recent version is created, and following commits in master will start updating the content of the new Draft.  
 
+## Publishing a Release
+
+A release of a particular version is published after being tested, once the objectives for the current iteration are accomplished. From that moment on, the release is frozen. New commits into `master` branch won't affect the contents of the release, even if the name of the release matches the current version (pointed out by `package.json`). 
+
 ## Files
 
 Currently, the following files are being generated during each build:
@@ -20,5 +24,3 @@ Currently, the following files are being generated during each build:
 
 At this moment, MacOS files are being used for testing purposes only, whereas Windows files are being used
 in productive instances. Actual application installers are in `.dmg`, `.msi` and `.exe` files.
-
-# Creating
