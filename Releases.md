@@ -24,3 +24,9 @@ Currently, the following files are being generated during each build:
 
 At this moment, MacOS files are being used for testing purposes only, whereas Windows files are being used
 in productive instances. Actual application installers are in `.dmg`, `.msi` and `.exe` files.
+
+## Caveats & Known Issues
+
+Currently, whenever the current version is updated and pushed into `master` branch, two Drafts named after the  aforementioned version is created for each country instance: One containing the installers and files, and the other empty. We are handling this situation by manually deleting the empty ones.
+
+Sometimes happens that even though the build process for a particular country instance finishes successfully on Travis, for some reason its files aren't updated. We are handling this situation by checking the files manually, by installing the app on both Windows and MacOs and verifying that the changes were successfully applied. Though it's pretty annoying, it's the best trade-off we've found until this moment (in terms of gain vs cost).
