@@ -23,7 +23,7 @@ means that it will not be possible to read their content.
 ## Lab Record Imports: Patient Identification (PID)
 
 When uploading Lab Record to the server, you may want to specify if there is a column
-containing Patient ID values. This data is extremely 
+containing `Patient ID` values. This data is extremely 
 sensitive and has to be treated specially, so it remains private.
 
 If so, in the first step of the wizard you can mark that column as `Patient Id`.
