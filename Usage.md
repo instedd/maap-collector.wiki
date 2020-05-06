@@ -12,7 +12,7 @@ Import Wizard for Electronic Pharmacy Stock Records is enabled for every type of
 
 ## Patient Health Information (PHI)
 
-When uploading files to the server, you may want to specify which columns contains
+When uploading files to the server, you may want to specify if any of your columns contains
 sensitive data. 
 
 In the first step of the wizard you can specify which of your columns
