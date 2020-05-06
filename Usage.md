@@ -15,9 +15,10 @@ Import Wizard for Electronic Pharmacy Stock Records is enabled for every type of
 When uploading files to the server, you may want to specify if any of your columns contains
 sensitive data. 
 
-In the first step of the wizard you can specify which of your columns
+If that's so, in the first step of the wizard you can specify which of your columns
 contains sensitive data and mark them as `PHI`. Values 
-of those columns will be obfuscated in the file stored server side. 
+of those columns will be obfuscated in the file stored server side, which
+means that it will not be possible to read their content.
 
 ## Lab Record Imports: Patient Identification (PID)
 
