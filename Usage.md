@@ -11,7 +11,7 @@ skip `Patient Identification` section.
 
 ## Patient Identification (PID)
 
-In the first step of the wizard you can specify if one of the columns of your file
+In the first step of the wizard you can specify if one your columns
 contains PID values. When you mark one of your columns as `Patient Id`, 
 you are telling the server to hash the values of that columns, 
 in order to keep the patient's anonymity.
