@@ -9,4 +9,4 @@ Several countries need to collect information on antibiotic consumption, patient
 * Offline functionalities, with synchronization happening when a network is available
 * Obfuscation of sensitive patient information (also known as [PHI](https://en.wikipedia.org/wiki/Protected_health_information))
 
-The application's installers are built for Windows and MacOS, but the main end-users work with Windows. The computers in which the system runs usually have limited resources, so performance is relevant.
+The application's installers are built for Windows and MacOS, but the main end-users work with Windows. The computers in which the system runs usually have limited resources, so performance is relevant. Different installers are built for each country currently using the Collector app, pointing the backend towards a different server. All installers are available in the [releases page](https://github.com/instedd/maap-collector/releases)
