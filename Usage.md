@@ -1,4 +1,21 @@
-# Lab Record Imports
+# Import Wizard
+
+Maap Collector tool offers hashing and obfuscation capabilities to avoid exposing sensitive data
+through and Import Wizard.
+
+Regarding Lab Records, at this moment Import Wizard is enabled only whenever the `Site` 
+you are working on has a `Hospital`. If your Site does not have a `Hospital`, it is likely
+that you will not have any patient related information you would like to mark as confidential.
+Therefore, the Wizard was removed in order to achieved a more straightforward import.
+
+Import Wizard for Electronic Pharmacy Stock Records is enabled for every type of `Site`.
+
+## Patient Health Information (PHI)
+
+When uploading Lab Record Imports to the server, you may want to specify which columns contains
+sensitive data. 
+
+## Lab Record Imports
 
 When uploading Lab Record Imports to the server, you may want to specify which columns
 contains Patient ID values or Patient Health Information. This data is extremely 
@@ -9,7 +26,7 @@ At this moment, Import Wizard is enabled only whenever the `Site` you're working
 has a `Hospital`. If you're working on a `Site` that doesn't have a `Hospital` you can
 skip `Patient Identification` section.
 
-## Patient Identification (PID)
+### Patient Identification (PID)
 
 In the first step of the wizard you can specify if one your columns
 contains PID values. When you mark one of your columns as `Patient Id`, 
@@ -17,6 +34,4 @@ you are telling the server to hash the values of that columns,
 in order to keep the patient's anonymity.
 
 If your file contains a `Patient ID` column, but it is already hashed (e.g if your file
-has already been processed by `WHONET` tool, you don't have to hashed them again.
-
-## Patient Health Information (PHI)
+has already been processed by `WHONET` tool), you don't have to hashed them again.
