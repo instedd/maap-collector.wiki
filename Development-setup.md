@@ -88,3 +88,14 @@ Migrations will be checked and run everytime the app starts, provided the user h
 
 Whenever you modify the schema, take into account how the data should evolve from the previous schema version to the one
 you're introducing (e.g.: if you're adding a column, should you be setting a default value for existing rows?).
+
+# Caveats & Known Issues
+
+Sometimes SQLite database gets corrupted. If that's so, you can open DevTools in Collector app and type:
+
+```
+const { remote } = require('electron')
+remote.app.getPath('userData')
+```
+
+This will output the path to database files in the host. Log out from the application and delete them. After logging in again, a clean brand new database will be created. 
