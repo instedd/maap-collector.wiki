@@ -28,7 +28,9 @@ sensitive and has to be treated specially, so it remains private.
 
 If so, in the first step of the wizard you can mark that column as `Patient Id`.
 By doing this, you are telling the server to hash the values of that column
-in order to keep the patient's anonymity.
+in order to keep the patient's anonymity. This means that the original values
+will be mapped into a complex combination of number and letters that only 
+the `Maap Admins` will be able to relate to the original IDs.
 
 If your file contains a `Patient ID` column, but it is already hashed (e.g if your file
 has already been processed by `WHONET` tool), you don't have to hash them again.
