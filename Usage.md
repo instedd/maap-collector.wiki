@@ -37,3 +37,21 @@ the `Maap Admins` will be able to relate to the original IDs.
 
 If your file contains a `Patient ID` column, but it is already hashed (e.g if your file
 has already been processed by `WHONET` tool), you don't have to hash them again.
+
+# Synchronization
+
+In order to constantly keep up to date, Maap Collector relies on a `Synchronization Process` which is
+triggered every time the Collectors are using the app, switching between actions and tabs, 
+and their computers are online.
+
+Synchronization is a two-step process that can be summarized as follows:
+
+1. Download the most recent changes from the server.
+2. Upload to the server collector's new files, entries or changes that the Collector performed in their local application.
+
+This process applies for the following entities:
+* Sites
+* Antibiotics
+* Antibiotic Consumption Stats
+* Patient
+* Patient Entries
