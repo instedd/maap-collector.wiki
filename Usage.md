@@ -1,12 +1,12 @@
 # Import Wizard
 
-Maap Collector tool offers hashing and obfuscation capabilities to avoid exposing sensitive data
-through and Import Wizard.
+Maap Collector tool offers hashing and obfuscation capabilities through and Import Wizard,
+to avoid exposing sensitive data in the server.
 
 Regarding Lab Records, at this moment Import Wizard is enabled only whenever the `Site` 
 you are working on has a `Hospital`. If your Site does not have a `Hospital`, it is likely
 that you will not have any patient related information you would like to mark as confidential.
-Therefore, the Wizard was removed in order to achieved a more straightforward import.
+Therefore, the Wizard was removed in order to make import process more straightforward.
 
 Import Wizard for Electronic Pharmacy Stock Records is enabled for every type of `Site`.
 
@@ -15,7 +15,11 @@ Import Wizard for Electronic Pharmacy Stock Records is enabled for every type of
 When uploading Lab Record Imports to the server, you may want to specify which columns contains
 sensitive data. 
 
-## Lab Record Imports
+In the first step of the wizard you can specify which of your columns
+contains sensitive data and mark them as `PHI`. Values 
+of those columns will be obfuscated in the file stored server side. 
+
+## Lab Record Imports: Patient Identification (PID)
 
 When uploading Lab Record Imports to the server, you may want to specify which columns
 contains Patient ID values or Patient Health Information. This data is extremely 
