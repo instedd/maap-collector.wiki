@@ -20,13 +20,16 @@ contains sensitive data and mark them as `PHI`. Values
 of those columns will be obfuscated in the file stored server side, which
 means that it will not be possible to read their content.
 
+If your file contains `PHI` column, but they are already obfuscated (e.g if your file
+has already been processed by `WHONET` tool), you don't need to obfuscate them again.
+
 ## Lab Record Imports: Patient Identification (PID)
 
 When uploading Lab Record to the server, you may want to specify if there is a column
 containing `Patient ID` values. This data is extremely 
 sensitive and has to be treated specially, so it remains private.
 
-If so, in the first step of the wizard you can mark that column as `Patient Id`.
+If so, in the first step of the wizard you can mark that column as `Patient ID`.
 By doing this, you are telling the server to hash the values of that column
 in order to keep the patient's anonymity. This means that the original values
 will be mapped into a complex combination of number and letters that only 
