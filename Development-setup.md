@@ -34,6 +34,10 @@ $ yarn build-e2e
 $ yarn test-e2e
 ```
 
+## Store
+
+While this application can work in standalone mode, you may want to configure the [store project](https://github.com/instedd/maap-store) (the back-office where site information is configured) to have the complete landscape of the application's use.
+
 # Migrations
 
 Migrations are based on Sequelized's Umzug library. So if there's anything missing here, try taking a look at: https://github.com/sequelize/umzug.
