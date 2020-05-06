@@ -1,6 +1,6 @@
 # Import Wizard
 
-Maap Collector tool offers hashing and obfuscation capabilities through and Import Wizard,
+Maap Collector tool offers hashing and obfuscation capabilities through an Import Wizard,
 to avoid exposing sensitive data in the server.
 
 Regarding Lab Records, at this moment Import Wizard is enabled only whenever the `Site` 
