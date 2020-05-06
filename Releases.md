@@ -7,7 +7,7 @@ Each release is named following `Semantic Versioning technique` (`<Major.Minor.P
 
 ## Drafts
 
-Commits pushed into `master` branch trigger a build and resulting files are pushed into the most recent Draft, which is named after `package.json` `version` number. This process will repeat indefinitely until either the Draft is published (released) or the `version` field is updated. In the latter case, a new Draft for that now most recent version is created, and following commits in master will start updating the content of the new Draft.  
+Commits pushed into `master` branch trigger a build and resulting files are pushed into the most recent Draft, which is named after `package.json` `version` number. This process will repeat indefinitely until either the Draft is published (released) or the `version` field is updated. In the latter case, a new Draft for that now-most-recent version is created, and following commits in master will start updating the content of the new Draft.  
 
 ## Publishing a Release
 
