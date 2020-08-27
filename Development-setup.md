@@ -99,7 +99,7 @@ Sometimes SQLite database gets corrupted. If that's so, you can open DevTools in
 
 ```
 const { remote } = require('electron')
-remote.app.getPath('userData') + '/maap/app/db/storage'
+`${remote.app.getPath('userData')}/maap/app/db/storage/`
 ```
 
 This will output the path to database files in the host. Log out from the application and delete them. After logging in again, a clean brand new database will be created. 
