@@ -10,7 +10,7 @@ Therefore, the Wizard has been removed in order to make import process more stra
 
 Import Wizard for Electronic Pharmacy Stock Records is enabled for every type of `Site`.
 
-## Patient Health Information (PHI)
+## Protected Health Information (PHI)
 
 When uploading files to the server, you may want to specify if any of your columns contains
 sensitive data. 
