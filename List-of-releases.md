@@ -19,4 +19,7 @@ https://github.com/instedd/maap-collector/releases/tag/v1.1.1-sl
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ng
 ## Malawi
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-mw
-##
+## Demo
+https://github.com/instedd/maap-collector/releases/tag/v1.1.1-demo
+## Burkina Faso
+https://github.com/instedd/maap-collector/releases/tag/v1.1.1-bf
