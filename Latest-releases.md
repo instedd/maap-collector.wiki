@@ -1,4 +1,6 @@
 # Version 1.1.1
+##Ghana
+https://github.com/instedd/maap-collector/releases/tag/v1.1.1-gh
 ## Zambia
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-zw
 ## Tanzania
