@@ -60,5 +60,6 @@ For `Lab Record Imports` and `Electronic Pharmacy Stock Record Imports` only ste
 
 ## Site setting and synchronization
 
-The synchronization process of Lab record imports varies depending opm the type of site you are working with.
-If the site has laboratory and has hospital every row of the a lab record import file will create a patient row
+The synchronization process of Lab record imports varies depending on the type of site.
+If the site `has laboratory` and `has hospital` every row of e lab record import file will trigger the creation of a patient row that can be edited later.
+If the site only `has laboratory` the lab record import file will be synchronized faster without creating any additional rows. 
