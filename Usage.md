@@ -57,3 +57,8 @@ This process applies for the following entities:
 * Patient Entries
 
 For `Lab Record Imports` and `Electronic Pharmacy Stock Record Imports` only step (2) of the process applies. That is, new files and changes to the files are uploaded to the server, but any of the other files uploaded to the server by other Collectors are downloaded by the app. That is because `Maap Collector` is just a data collection. Its main purpose is to keep all files server side, and Collectors do not need to have access to other uploaded files.
+
+## Site setting and synchronization
+
+The synchronization process of Lab record imports varies depending opm the type of site you are working with.
+If the site has laboratory and has hospital every row of the a lab record import file will create a patient row
