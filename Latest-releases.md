@@ -25,3 +25,5 @@ https://github.com/instedd/maap-collector/releases/tag/v1.1.1-mw
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-demo
 ## Burkina Faso
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-bf
+## Senegal
+https://github.com/instedd/maap-collector/releases/tag/v1.1.1-sn
