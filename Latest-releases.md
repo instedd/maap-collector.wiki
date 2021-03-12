@@ -10,7 +10,7 @@ https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ke
 ## Gabon
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ga
 ## Zimbabwe
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-zw
+https://github.com/instedd/maap-collector/releases/tag/v1.2.0-zw
 ## Uganda
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ug
 ## Eswatini
