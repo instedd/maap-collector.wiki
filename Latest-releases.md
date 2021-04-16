@@ -1,4 +1,6 @@
 # Version 1.2.1
+## Cameroon
+https://github.com/instedd/maap-collector/releases/tag/v1.2.1-cm
 ## Zimbabwe
 https://github.com/instedd/maap-collector/releases/tag/v1.2.1-zw
 # Version 1.1.1
