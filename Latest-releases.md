@@ -1,6 +1,6 @@
-# Version 1.2.0
+# Version 1.2.1
 ## Zimbabwe
-https://github.com/instedd/maap-collector/releases/tag/v1.2.0-zw
+https://github.com/instedd/maap-collector/releases/tag/v1.2.1-zw
 # Version 1.1.1
 ## Ghana
 https://github.com/instedd/maap-collector/releases/tag/v1.1.1-gh
