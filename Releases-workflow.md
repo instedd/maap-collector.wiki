@@ -1,0 +1,11 @@
+We release new versions of the app through [Github Actions](https://github.com/instedd/maap-collector/compare/104756c4c996e4d271d6b6bdb7e660927bf7fb0d..62241dfdfebdf4a3bb9509cc086d473c5fc6f920).
+
+For each push, the CI runs some tests on Linux, then builds the app in both Windows & macOS - all of that in the [Build workflow](https://github.com/instedd/maap-collector/blob/62241dfdfebdf4a3bb9509cc086d473c5fc6f920/.github/workflows/build.yml).
+
+If the Build workflow succeeds on the `master` branch, the Release workflows trigger and publish a draft [Github Release](https://github.com/instedd/maap-collector/releases) for each of the Maap instances. There's [one workflow per instance](https://github.com/instedd/maap-collector/tree/62241dfdfebdf4a3bb9509cc086d473c5fc6f920/.github/workflows), so each of them can be individually cancelled and/or retried if anything goes wrong.
+
+Since the Release workflows are triggered by a Workflow Run event, Github Actions uses the workflow definition that's on the `master` branch after the original Build workflow succeeds. This means that **changes to the Release workflows made on a branch are not acknowledged** until merged into the repo's default branch. The Release workflows take care of checking out the commit the Build workflow was based on (ie, they release whatever app's code the Build workflow worked with).
+
+The Release workflows are all the same - they just change which instance they are building. If you want to change them, edit the [`release.yml`](https://github.com/instedd/maap-collector/blob/62241dfdfebdf4a3bb9509cc086d473c5fc6f920/release.yml) template at the repo's root, and then run `yarn run generate-release-workflows` to [re-]create the per-instance release workflow file (the ones in `.github/workflows/release-XXXX.yml`). **You have to commit the per-instance files** for Github Actions to honour them - editing the template is not enough. And don't forget they have to be on the `master` branch.
+
+The version number comes from the `package.json` file.
