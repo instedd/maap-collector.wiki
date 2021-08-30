@@ -1,34 +1,33 @@
-# Version 1.2.1
+# Version 1.2.2
 ## Cameroon
-https://github.com/instedd/maap-collector/releases/tag/v1.2.1-cm
+https://github.com/instedd/maap-collector/releases/tag/v1.2.2-cm
 ## Zimbabwe
-https://github.com/instedd/maap-collector/releases/tag/v1.2.1-zw
-# Version 1.1.1
+https://github.com/instedd/maap-collector/releases/tag/v1.2.2-zw
 ## Ghana
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-gh
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-gh
 ## Zambia
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-zw
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-zw
 ## Tanzania
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-tz
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-tz
 ## Kenia 
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ke
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-ke
 ## Gabon
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ga
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-ga
 ## Zimbabwe
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-zw
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-zw
 ## Uganda
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ug
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-ug
 ## Eswatini
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-sz
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-sz
 ## Sierra Leone
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-sl
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-sl
 ## Nigeria
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-ng
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-ng
 ## Malawi
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-mw
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-mw
 ## Demo
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-demo
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-demo
 ## Burkina Faso
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-bf
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-bf
 ## Senegal
-https://github.com/instedd/maap-collector/releases/tag/v1.1.1-sn
+https://github.com/instedd/maap-collector/releases/tag/v1.1.2-sn
