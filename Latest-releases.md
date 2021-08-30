@@ -9,7 +9,7 @@ https://github.com/instedd/maap-collector/releases/tag/v1.1.2-gh
 https://github.com/instedd/maap-collector/releases/tag/v1.1.2-zw
 ## Tanzania
 https://github.com/instedd/maap-collector/releases/tag/v1.1.2-tz
-## Kenia 
+## Kenya 
 https://github.com/instedd/maap-collector/releases/tag/v1.1.2-ke
 ## Gabon
 https://github.com/instedd/maap-collector/releases/tag/v1.1.2-ga
